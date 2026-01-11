@@ -76,3 +76,5 @@ You lose points if:
 - You have to make a custom plugin
 
 You can submit by making a PR and putting links below. There are no prizes.
+
+- [Gradle, non-discovery named processor](https://github.com/wrprice/debtbomb-java/blob/gradle/challenge/gradle/debtbomb-example/build.gradle.kts#L34-L35)
